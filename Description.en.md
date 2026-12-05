@@ -4,7 +4,9 @@
 
 An unofficial Windows patch for **ZanZarah: The Hidden Portal**. It keeps the original world, story and combat system. Look through an open doorway into the next area, see more of the world on a widescreen display and use a controller to explore, talk, trade and fight.
 
-Requires the installed [Steam edition](https://store.steampowered.com/app/384570/). Tested on build 743506. You can continue from your existing saves.
+**The patch does not include any complete original game files. Installation requires the original Steam edition of ZanZarah: The Hidden Portal.**
+
+Tested on [Steam build 743506](https://store.steampowered.com/app/384570/). You can continue from your existing saves.
 
 ## Faster travel between areas
 
