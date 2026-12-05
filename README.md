@@ -16,6 +16,6 @@ An unofficial patch for the original Steam game. At 88 passages you can see into
 
 Download **ZanZarah-Restore-Setup.exe** and select the installed game folder. Fast transitions and HD textures are independent options. Your saves and game language carry over.
 
-![Ворота Тиралина / Tiralin gates](images/gate.png)
+![Эми на лесной тропе / Amy on a forest path](images/forest.jpg)
 
-![Вид через арку / View through the arch](images/arch.png)
+![Вид внутрь таверны через открытую дверь / View into the tavern through the open door](images/tavern.jpg)
