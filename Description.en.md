@@ -6,7 +6,7 @@ An unofficial Windows patch for **ZanZarah: The Hidden Portal**. It keeps the or
 
 **The patch does not include any complete original game files. Installation requires the original Steam edition of ZanZarah: The Hidden Portal.**
 
-Tested on [Steam build 743506](https://store.steampowered.com/app/384570/). You can continue from your existing saves.
+Tested on Windows 11 with game version 1.010 ([Steam build 743506](https://store.steampowered.com/app/384570/)). You can continue from your existing saves.
 
 ## Faster travel between areas
 

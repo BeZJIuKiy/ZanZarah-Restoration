@@ -10,6 +10,8 @@
 
 **Патч не содержит полных оригинальных файлов игры. Для установки требуется оригинальная Steam-версия ZanZarah: The Hidden Portal.**
 
+Патч проверен на Windows 11 с версией игры 1.010 (сборка Steam 743506).
+
 Скачайте **ZanZarah-Restore-Setup.exe** и укажите папку установленной игры. Быстрые переходы и HD-текстуры можно выбрать отдельно. Сохранения и язык игры сохраняются.
 
 ## [English overview and installation](Description.en.md)
@@ -17,6 +19,8 @@
 An unofficial patch for the original Steam game. At 88 passages you can see into the neighbouring area and walk through without a loading screen when it is ready. The patch adds widescreen support, 2,518 HD textures, controller support and bulk purchases.
 
 **The patch does not include any complete original game files. Installation requires the original Steam edition of ZanZarah: The Hidden Portal.**
+
+Tested on Windows 11 with game version 1.010 (Steam build 743506).
 
 Download **ZanZarah-Restore-Setup.exe** and select the installed game folder. Fast transitions and HD textures are independent options. Your saves and game language carry over.
 
