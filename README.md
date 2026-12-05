@@ -1,0 +1,21 @@
+# ZanZarah Restoration
+
+**0.9.0 Beta** · Windows · [ZanZarah: The Hidden Portal on Steam](https://store.steampowered.com/app/384570/)
+
+[Скачать / Download EXE](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/latest/download/ZanZarah-Restore-Setup.exe) · [Все версии / Releases](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases) · [Ошибки / Issues](https://github.com/BeZJIuKiy/ZanZarah-Restoration/issues/new/choose)
+
+## [Описание и установка на русском](Description.ru.md)
+
+Неофициальный патч для оригинальной Steam-версии. В 88 проходах можно увидеть соседнюю локацию и перейти в неё без экрана загрузки, если она уже готова. Патч добавляет широкоформатное изображение, 2 518 HD-текстур, управление геймпадом и покупку нескольких предметов за раз.
+
+Скачайте **ZanZarah-Restore-Setup.exe** и укажите папку установленной игры. Быстрые переходы и HD-текстуры можно выбрать отдельно. Сохранения и язык игры сохраняются.
+
+## [English overview and installation](Description.en.md)
+
+An unofficial patch for the original Steam game. At 88 passages you can see into the neighbouring area and walk through without a loading screen when it is ready. The patch adds widescreen support, 2,518 HD textures, controller support and bulk purchases.
+
+Download **ZanZarah-Restore-Setup.exe** and select the installed game folder. Fast transitions and HD textures are independent options. Your saves and game language carry over.
+
+![Ворота Тиралина / Tiralin gates](images/gate.png)
+
+![Вид через арку / View through the arch](images/arch.png)
