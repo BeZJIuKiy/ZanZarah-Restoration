@@ -1,4 +1,4 @@
-# ZanZarah Restoration · 0.9.0 Beta
+# ZanZarah Restoration · 0.9.1 Beta
 
 [Русский](Description.ru.md) · [Download the patch](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/latest/download/ZanZarah-Restore-Setup.exe) · [Report a bug](https://github.com/BeZJIuKiy/ZanZarah-Restoration/issues/new/choose)
 
@@ -34,6 +34,7 @@ Use a controller for exploration, dialogue, menus, inventory, maps, runes, fairy
 
 ## Startup and settings
 
+- When you launch the game from Steam, the Command Prompt closes as soon as the game takes focus. It may appear briefly during startup.
 - Fixed a black screen when launching from the Steam library that previously required switching away from the game and back.
 - Adjust resolution, view distance, small object visibility and sound in the game. Hold **Shift** during startup to open the original settings dialog.
 - The game runs in a borderless fullscreen window. Fixes improve mouse capture after **Alt+Tab** and menu navigation with **Esc**. The game can use more address space on 64-bit Windows.
