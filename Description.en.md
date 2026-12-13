@@ -1,8 +1,12 @@
 # ZanZarah Restoration · 0.9.2 Beta
 
-[Русский](Description.ru.md) · [Download the patch](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/download/v0.9.2/ZanZarah-Restore-Setup.exe) · [Report a bug](https://github.com/BeZJIuKiy/ZanZarah-Restoration/issues/new/choose)
+[Русский](Description.ru.md) · [Download the patch](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/download/v0.9.2/ZanZarah-Restore-Setup.exe) · [Report a bug](https://github.com/BeZJIuKiy/ZanZarah-Restoration/issues/new/choose) · [Controller layout](#controller-layout)
 
-An unofficial Windows patch for **ZanZarah: The Hidden Portal**. It keeps the original world, story and combat system. Look through an open doorway into the next area, see more of the world on a widescreen display and use a controller to explore, talk, trade and fight.
+I made this unofficial patch for myself. I wanted to play ZanZarah again in widescreen, use a controller and spend less time looking at loading screens. I decided to share it with anyone else who’d like to revisit the game.
+
+In **ZanZarah: The Hidden Portal** on Windows, you can now look inside the tavern from the street, walk in and talk to the bartender. The story, world and combat rules are unchanged.
+
+**This is a beta, so you may run into bugs.** If you do, please [let me know](https://github.com/BeZJIuKiy/ZanZarah-Restoration/issues/new/choose) where you were and what you did just before it happened.
 
 **The patch does not include any complete original game files. Installation requires the original Steam edition of ZanZarah: The Hidden Portal.**
 
@@ -32,16 +36,95 @@ The optional HD pack covers **2,518 textures** processed with Real-ESRGAN. Chara
 
 You can enable HD textures and fast transitions independently. Widescreen support is included in every configuration.
 
-## Controller support and shopping
+## Controller layout
 
-Use a controller for exploration, dialogue, menus, inventory, maps, runes, fairy selection and combat. Tested with DualSense. Keyboard and mouse remain available.
+I tested the controls on DualSense. Xbox labels show the equivalent buttons. × is the PlayStation Cross button. Arrows refer to the D-pad unless a stick is specified. You can still use the keyboard and mouse.
 
-- **Create / Share** on PlayStation controllers and **View** on Xbox controllers open F1 help. You can browse the pages with the controller.
-- Buy up to 999 items at once. Type the quantity or adjust it in steps of 1 or 10 with a controller. The shop checks available space and the currency required for each offer.
-- Holding a button while leaving a menu no longer triggers an unintended action. Control also returns after the opponent’s final line of dialogue.
+**During free exploration, pressing L1 + R1 (LB + RB) together overwrites your current save slot.**
+
+### Exploration
+
+| PlayStation | Xbox | Action |
+| --- | --- | --- |
+| Left stick | Left stick | Move |
+| Right stick | Right stick | Look around |
+| × | A | Interact when prompted, for example to talk to a character |
+| R2 | RT | Primary action |
+| ○ | B | Jump |
+| △ | Y | Open or close the bag once it’s available |
+| Options | Menu | Open the pause menu and journal |
+| L1 + R1 | LB + RB | Quicksave to the current slot |
+
+### Menus, settings and help
+
+| PlayStation | Xbox | Action |
+| --- | --- | --- |
+| D-pad | D-pad | Move the highlight |
+| Left stick | Left stick | Move the cursor |
+| × | A | Confirm |
+| ○ | B | Cancel or go back |
+| L1 / R1 | LB / RB | Switch settings tabs |
+| Create / Share | View | Open help (F1) |
+| ← / → | ← / → | Turn help pages. Press ○ (B) to close |
+
+### Intro, dialogue and chest puzzle
+
+| PlayStation | Xbox | Action |
+| --- | --- | --- |
+| × or ○ | A or B | Skip the intro video |
+| ↑ / ↓ | ↑ / ↓ | Highlight a reply |
+| × | A | Advance, reply or collect a reward. Release and press again for the next action |
+| D-pad | D-pad | Highlight a tile in the chest puzzle |
+| × | A | Select the tile |
+
+### Bag, runes and fairy collection
+
+| PlayStation | Xbox | Action |
+| --- | --- | --- |
+| L1 / R1 | LB / RB | Switch bag tabs |
+| L2 / R2 | LT / RT | Scroll the list |
+| D-pad or left stick | D-pad or left stick | Highlight an item or target |
+| × | A | Pick up an item, fairy or spell. Move to the target and press again to place or use it |
+| ○ | B | Cancel the selection or go back |
+| ← / → | ← / → | Move between rune columns |
+| D-pad | D-pad | Browse the fairy collection |
+
+### Shop
+
+| PlayStation | Xbox | Action |
+| --- | --- | --- |
+| ↑ | ↑ | Move from Buy to the quantity arrows |
+| ← / → | ← / → | Choose minus or plus |
+| × | A | On an arrow, change the quantity by one |
+| L1 / R1 | LB / RB | Subtract or add 10. Hold to repeat |
+| ↓ | ↓ | Return to Buy |
+| × | A | On Buy, confirm the purchase |
+
+You can buy up to 999 items at a time if you have enough currency and space in your bag. If the merchant asks for crystals, elven coins don’t count. On a keyboard, type the quantity or use the + and − keys.
+
+### Before a duel
+
+| PlayStation | Xbox | Action |
+| --- | --- | --- |
+| ↑ or ← | ↑ or ← | Previous fairy |
+| ↓ or → | ↓ or → | Next fairy |
+| Right stick ← / → | Right stick ← / → | Rotate the camera |
+| × | A | Start the duel |
+
+### During a duel
+
+| PlayStation | Xbox | Action |
+| --- | --- | --- |
+| Left stick | Left stick | Move |
+| Right stick | Right stick | Aim |
+| R1 | RB | Hold to charge an attack, release to fire |
+| L1 | LB | Switch spells |
+| ↑ / ↓ | ↑ / ↓ | Select a fairy that can fight. The switch takes effect about a second after the last press |
+| R2 or ○ | RT or B | Jump |
 
 ## Startup and settings
 
+- Holding a button while leaving a menu no longer triggers an unintended action. Control also returns after the opponent’s final line of dialogue.
 - When you launch the game from Steam, the Command Prompt closes as soon as the game takes focus. It may appear briefly during startup.
 - Fixed a black screen when launching from the Steam library that previously required switching away from the game and back.
 - Adjust resolution, view distance, small object visibility and sound in the game. Hold **Shift** during startup to open the original settings dialog.

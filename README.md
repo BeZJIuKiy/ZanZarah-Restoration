@@ -6,11 +6,17 @@
 
 ## [Описание и установка на русском](Description.ru.md)
 
-Неофициальный патч для оригинальной Steam-версии. В 88 проходах можно увидеть соседнюю локацию и перейти в неё без экрана загрузки, если она уже готова. Патч добавляет широкоформатное изображение, 2 518 HD-текстур, управление геймпадом и покупку нескольких предметов за раз.
+Я делал этот неофициальный патч для себя. Хотелось снова пройти ZanZarah на широком экране с геймпадом и реже видеть экран загрузки. В итоге решил поделиться с теми, кто тоже хочет вернуться в игру.
+
+Подойдите к таверне и остановитесь у открытой двери. Уже с улицы видно, кто сидит за стойкой. Заглянуть в соседнюю локацию можно в 88 проходах. Когда следующая локация готова, можно пройти без экрана загрузки. В патч также входят 2 518 HD-текстур и возможность покупать несколько предметов за раз.
+
+**Это бета, ошибки ещё возможны.** Если что-то пошло не так, [расскажите мне](https://github.com/BeZJIuKiy/ZanZarah-Restoration/issues/new/choose), где вы были и что сделали перед этим.
 
 **Патч не содержит полных оригинальных файлов игры. Для установки требуется оригинальная Steam-версия ZanZarah: The Hidden Portal.**
 
-**[0.9.2](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/tag/v0.9.2)** · Фея тренера продолжает полёт при переходе через открытый проём. Исправлены камера во вступлении и управление в диалогах. В свободном исследовании **L1 + R1 перезаписывает текущее сохранение**.
+**[0.9.2](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/tag/v0.9.2)** · Фея тренера продолжает полёт при переходе через открытый проём. Исправлены камера во вступлении и управление в диалогах. В свободном исследовании **L1 + R1 (LB + RB) перезапишет текущий слот сохранения**.
+
+[Раскладка геймпада](Description.ru.md#%D1%80%D0%B0%D1%81%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0-%D0%B3%D0%B5%D0%B9%D0%BC%D0%BF%D0%B0%D0%B4%D0%B0) · Исследование мира, меню, диалоги, сумка, торговля и бои
 
 Патч проверен на Windows 11 с версией игры 1.010 (сборка Steam 743506).
 
@@ -18,11 +24,17 @@
 
 ## [English overview and installation](Description.en.md)
 
-An unofficial patch for the original Steam game. At 88 passages you can see into the neighbouring area and walk through without a loading screen when it is ready. The patch adds widescreen support, 2,518 HD textures, controller support and bulk purchases.
+I made this unofficial patch for myself. I wanted to play ZanZarah again in widescreen, use a controller and spend less time looking at loading screens. I decided to share it with anyone else who’d like to revisit the game.
+
+Stand outside the tavern and you can see who’s at the bar through the open door. At 88 passages you can look into the next area and walk through without a loading screen once it’s ready. The patch also includes 2,518 HD textures and lets you buy items in bulk.
+
+**This is a beta, so you may run into bugs.** If you do, please [let me know](https://github.com/BeZJIuKiy/ZanZarah-Restoration/issues/new/choose) where you were and what you did just before it happened.
 
 **The patch does not include any complete original game files. Installation requires the original Steam edition of ZanZarah: The Hidden Portal.**
 
-**[0.9.2](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/tag/v0.9.2)** · A trainer’s fairy keeps flying as you cross an open doorway. This update also fixes the opening camera and dialogue controls. During free exploration, **L1 + R1 overwrites the current save slot**.
+**[0.9.2](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/tag/v0.9.2)** · A trainer’s fairy keeps flying as you cross an open doorway. This update also fixes the opening camera and dialogue controls. During free exploration, **L1 + R1 (LB + RB) overwrites your current save slot**.
+
+[Controller layout](Description.en.md#controller-layout) · Exploration, menus, dialogue, inventory, shops and duels
 
 Tested on Windows 11 with game version 1.010 (Steam build 743506).
 
@@ -30,4 +42,4 @@ Download **ZanZarah-Restore-Setup.exe** and select the installed game folder. Fa
 
 ![Эми на лесной тропе / Amy on a forest path](images/forest.jpg)
 
-![Вид внутрь таверны через открытую дверь / View into the tavern through the open door](images/tavern.jpg)
+![Эми у открытой двери таверны. С улицы видны бармен и гость / Amy outside the tavern, with the bartender and a guest visible through the open door](images/tavern.jpg)
