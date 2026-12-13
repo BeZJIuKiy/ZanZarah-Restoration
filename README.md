@@ -1,8 +1,8 @@
 # ZanZarah Restoration
 
-**0.9.1 Beta** · Windows · [ZanZarah: The Hidden Portal on Steam](https://store.steampowered.com/app/384570/)
+**0.9.2 Beta** · Windows · [ZanZarah: The Hidden Portal on Steam](https://store.steampowered.com/app/384570/)
 
-[Скачать / Download EXE](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/latest/download/ZanZarah-Restore-Setup.exe) · [Все версии / Releases](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases) · [Ошибки / Issues](https://github.com/BeZJIuKiy/ZanZarah-Restoration/issues/new/choose)
+[Скачать / Download EXE](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/download/v0.9.2/ZanZarah-Restore-Setup.exe) · [Все версии / Releases](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases) · [Ошибки / Issues](https://github.com/BeZJIuKiy/ZanZarah-Restoration/issues/new/choose)
 
 ## [Описание и установка на русском](Description.ru.md)
 
@@ -10,7 +10,7 @@
 
 **Патч не содержит полных оригинальных файлов игры. Для установки требуется оригинальная Steam-версия ZanZarah: The Hidden Portal.**
 
-**0.9.1** · При запуске через Steam окно командной строки закрывается, как только игра получает фокус. В начале запуска окно может ненадолго появиться.
+**[0.9.2](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/tag/v0.9.2)** · Фея тренера продолжает полёт при переходе через открытый проём. Исправлены камера во вступлении и управление в диалогах. В свободном исследовании **L1 + R1 перезаписывает текущее сохранение**.
 
 Патч проверен на Windows 11 с версией игры 1.010 (сборка Steam 743506).
 
@@ -22,7 +22,7 @@ An unofficial patch for the original Steam game. At 88 passages you can see into
 
 **The patch does not include any complete original game files. Installation requires the original Steam edition of ZanZarah: The Hidden Portal.**
 
-**0.9.1** · When you launch the game from Steam, the Command Prompt closes as soon as the game takes focus. It may appear briefly during startup.
+**[0.9.2](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/tag/v0.9.2)** · A trainer’s fairy keeps flying as you cross an open doorway. This update also fixes the opening camera and dialogue controls. During free exploration, **L1 + R1 overwrites the current save slot**.
 
 Tested on Windows 11 with game version 1.010 (Steam build 743506).
 
