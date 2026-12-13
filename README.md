@@ -42,4 +42,4 @@ Download **ZanZarah-Restore-Setup.exe** and select the installed game folder. Fa
 
 ![Эми на лесной тропе / Amy on a forest path](images/forest.jpg)
 
-![Эми у открытой двери таверны. С улицы видны бармен и гость / Amy outside the tavern, with the bartender and a guest visible through the open door](images/tavern.jpg)
+![Эми у открытой двери таверны. С улицы видны бармен и гость / Amy outside the tavern, with the bartender and a guest visible through the open door](images/tavern.jpg?v=dab75a0f4ec6)
