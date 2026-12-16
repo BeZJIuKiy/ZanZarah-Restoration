@@ -1,6 +1,6 @@
-# ZanZarah Restoration · 0.9.2 Beta
+# ZanZarah Restoration · 0.9.4 Beta
 
-[Русский](Description.ru.md) · [Download the patch](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/download/v0.9.2/ZanZarah-Restore-Setup.exe) · [Report a bug](https://github.com/BeZJIuKiy/ZanZarah-Restoration/issues/new/choose) · [Controller layout](#controller-layout)
+[Русский](Description.ru.md) · [Download the patch](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/latest/download/ZanZarah-Restore-Setup.exe) · [Report a bug](https://github.com/BeZJIuKiy/ZanZarah-Restoration/issues/new/choose) · [Controller layout](#controller-layout)
 
 I made this unofficial patch for myself. I wanted to play ZanZarah again in widescreen, use a controller and spend less time looking at loading screens. I decided to share it with anyone else who’d like to revisit the game.
 
@@ -12,13 +12,24 @@ In **ZanZarah: The Hidden Portal** on Windows, you can now look inside the taver
 
 Tested on Windows 11 with game version 1.010 ([Steam build 743506](https://store.steampowered.com/app/384570/)). You can continue from your existing saves.
 
-## What’s new in 0.9.2
+## What’s new in 0.9.4
+
+This update fixes two areas in **Fast transitions between locations**.
+
+- In the Enchanted Forest near the broken arch, the green strip behind the trees is gone and the clouds fade into the distance. The cliffs on the path to the Ruins no longer show gaps or a dark seam.
+- In Monagham’s dwarf factory, the gap in the right wall is closed and the floor at the doorway now lines up with the walkway outside. When you turn around after leaving, a black surface no longer blocks the view into the workshop.
+
+Requires the original Steam version of ZanZarah 1.010 (build 743506). To upgrade from 0.9.0, 0.9.1, 0.9.2 or 0.9.3, close the game, run 0.9.4 over your existing installation and select the components you want to keep. Keep `_backup_original` for rollback.
+
+## Changes in 0.9.3
+
+When you leave the first house in Monagham, the cavern backdrop now stays aligned with the view through the doorway. The black wedge on the left lantern’s crystal is gone. This fix is part of **Fast transitions between locations**.
+
+## Changes in 0.9.2
 
 - A trainer’s fairy keeps its position as you cross an open doorway and return. You can see this when backing out of a room in the dwarf tower. Previews load fewer animations. Short pauses can still occur at area boundaries.
 - Fixed gaps, fog and foliage in several passages. In the Cloud Realm, the next island is visible through the open vortex. The camera in the opening sequence has also been corrected.
 - During free exploration, **L1 + R1 overwrites the current save slot**. In duels, press R2 or Circle to jump. Controller fixes cover dialogue choices, rewards and the chest puzzle. The widescreen catch prompt now points to the correct item.
-
-Requires the original Steam version of ZanZarah 1.010 (build 743506). To upgrade from 0.9.0 or 0.9.1, close the game, run 0.9.2 over your existing installation and select the components you want to keep. Keep `_backup_original` for rollback.
 
 ## Faster travel between areas
 
@@ -133,7 +144,7 @@ You can buy up to 999 items at a time if you have enough currency and space in y
 ## Install, update or remove
 
 1. Close the game. Back up your `Save` folder as a precaution. Allow about 8 GB of free space, or about 4 GB on each drive if the game and Windows temporary folder are on different drives.
-2. Download **ZanZarah-Restore-Setup.exe** from the Assets section of the [0.9.2 Beta release](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/tag/v0.9.2).
+2. Download **ZanZarah-Restore-Setup.exe** from the Assets section of the [latest release](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/latest).
 3. Run the installer, check the game’s root folder, choose the components and click **Install**. Both options are enabled by default. Launch the game through Steam as usual.
 4. To update, run the new installer and select the components you want to keep. To remove the patch, close the game and click **Uninstall patch**. Keep the `_backup_original` folder until you uninstall.
 

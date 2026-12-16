@@ -1,8 +1,8 @@
 # ZanZarah Restoration
 
-**0.9.2 Beta** · Windows · [ZanZarah: The Hidden Portal on Steam](https://store.steampowered.com/app/384570/)
+**0.9.4 Beta** · Windows · [ZanZarah: The Hidden Portal on Steam](https://store.steampowered.com/app/384570/)
 
-[Скачать / Download EXE](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/download/v0.9.2/ZanZarah-Restore-Setup.exe) · [Все версии / Releases](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases) · [Ошибки / Issues](https://github.com/BeZJIuKiy/ZanZarah-Restoration/issues/new/choose)
+[Скачать / Download EXE](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/latest/download/ZanZarah-Restore-Setup.exe) · [Все версии / Releases](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases) · [Ошибки / Issues](https://github.com/BeZJIuKiy/ZanZarah-Restoration/issues/new/choose)
 
 ## [Описание и установка на русском](Description.ru.md)
 
@@ -14,7 +14,7 @@
 
 **Патч не содержит полных оригинальных файлов игры. Для установки требуется оригинальная Steam-версия ZanZarah: The Hidden Portal.**
 
-**[0.9.2](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/tag/v0.9.2)** · Фея тренера продолжает полёт при переходе через открытый проём. Исправлены камера во вступлении и управление в диалогах. В свободном исследовании **L1 + R1 (LB + RB) перезапишет текущий слот сохранения**.
+**[0.9.4](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/latest)** · Исправлены просветы у Развалин, небо в Зачарованном лесу и вид через двери в Моногаме. В свободном исследовании **L1 + R1 (LB + RB) перезапишет текущий слот сохранения**.
 
 [Раскладка геймпада](Description.ru.md#%D1%80%D0%B0%D1%81%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0-%D0%B3%D0%B5%D0%B9%D0%BC%D0%BF%D0%B0%D0%B4%D0%B0) · Исследование мира, меню, диалоги, сумка, торговля и бои
 
@@ -32,7 +32,7 @@ Stand outside the tavern and you can see who’s at the bar through the open doo
 
 **The patch does not include any complete original game files. Installation requires the original Steam edition of ZanZarah: The Hidden Portal.**
 
-**[0.9.2](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/tag/v0.9.2)** · A trainer’s fairy keeps flying as you cross an open doorway. This update also fixes the opening camera and dialogue controls. During free exploration, **L1 + R1 (LB + RB) overwrites your current save slot**.
+**[0.9.4](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/latest)** · Fixed gaps near the Ruins, the sky in the Enchanted Forest and doorway views in Monagham. During free exploration, **L1 + R1 (LB + RB) overwrites your current save slot**.
 
 [Controller layout](Description.en.md#controller-layout) · Exploration, menus, dialogue, inventory, shops and duels
 
