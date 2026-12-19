@@ -1,6 +1,6 @@
 # ZanZarah Restoration
 
-**0.9.4 Beta** · Windows · [ZanZarah: The Hidden Portal on Steam](https://store.steampowered.com/app/384570/)
+**0.9.5 Beta** · Windows · [ZanZarah: The Hidden Portal on Steam](https://store.steampowered.com/app/384570/)
 
 [Скачать / Download EXE](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/latest/download/ZanZarah-Restore-Setup.exe) · [Все версии / Releases](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases) · [Ошибки / Issues](https://github.com/BeZJIuKiy/ZanZarah-Restoration/issues/new/choose)
 
@@ -14,7 +14,7 @@
 
 **Патч не содержит полных оригинальных файлов игры. Для установки требуется оригинальная Steam-версия ZanZarah: The Hidden Portal.**
 
-**[0.9.4](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/latest)** · Исправлены просветы у Развалин, небо в Зачарованном лесу и вид через двери в Моногаме. В свободном исследовании **L1 + R1 (LB + RB) перезапишет текущий слот сохранения**.
+**[0.9.5](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/latest)** · Исправлены проход по лестнице в подземелье Тиралина и разворот в лавовом тоннеле. Издалека видны огни ключей подъёмника, а из таверны виден замок на двери дома Руфуса. В свободном исследовании **L1 + R1 (LB + RB) перезапишет текущий слот сохранения**.
 
 [Раскладка геймпада](Description.ru.md#%D1%80%D0%B0%D1%81%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0-%D0%B3%D0%B5%D0%B9%D0%BC%D0%BF%D0%B0%D0%B4%D0%B0) · Исследование мира, меню, диалоги, сумка, торговля и бои
 
@@ -32,7 +32,7 @@ Stand outside the tavern and you can see who’s at the bar through the open doo
 
 **The patch does not include any complete original game files. Installation requires the original Steam edition of ZanZarah: The Hidden Portal.**
 
-**[0.9.4](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/latest)** · Fixed gaps near the Ruins, the sky in the Enchanted Forest and doorway views in Monagham. During free exploration, **L1 + R1 (LB + RB) overwrites your current save slot**.
+**[0.9.5](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/latest)** · Fixed the stairway in Tiralin’s dungeon and the turn back through the lava tunnel. The lift key lights are visible from a distance, and you can see the lock on Rufus’s door from the tavern. During free exploration, **L1 + R1 (LB + RB) overwrites your current save slot**.
 
 [Controller layout](Description.en.md#controller-layout) · Exploration, menus, dialogue, inventory, shops and duels
 

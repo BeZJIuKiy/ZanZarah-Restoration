@@ -1,4 +1,4 @@
-# ZanZarah Restoration · 0.9.4 Beta
+# ZanZarah Restoration · 0.9.5 Beta
 
 [Русский](Description.ru.md) · [Download the patch](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/latest/download/ZanZarah-Restore-Setup.exe) · [Report a bug](https://github.com/BeZJIuKiy/ZanZarah-Restoration/issues/new/choose) · [Controller layout](#controller-layout)
 
@@ -12,14 +12,23 @@ In **ZanZarah: The Hidden Portal** on Windows, you can now look inside the taver
 
 Tested on Windows 11 with game version 1.010 ([Steam build 743506](https://store.steampowered.com/app/384570/)). You can continue from your existing saves.
 
-## What’s new in 0.9.4
+## What’s new in 0.9.5
+
+Changes to **Fast transitions between locations**
+
+- In Tiralin’s dungeon, a stone wall no longer hides the stairway. Gaps along the sides and under the arch have been closed.
+- In the lava caves, turning back in the tunnel could cause Amy to fall through the floor. This has been fixed, and the camera no longer cuts through Amy at the crossing.
+- The colored lights on the lift keys are visible from a distance on the way back through the tunnel.
+- From the tavern in the elf village, you can now see the lock on Rufus’s door while the house is locked by the story.
+
+Requires the original Steam version of ZanZarah 1.010 (build 743506). To upgrade from versions 0.9.0 through 0.9.4, close the game, run 0.9.5 over your existing installation and select the components you want to keep. Keep `_backup_original` for rollback.
+
+## Changes in 0.9.4
 
 This update fixes two areas in **Fast transitions between locations**.
 
 - In the Enchanted Forest near the broken arch, the green strip behind the trees is gone and the clouds fade into the distance. The cliffs on the path to the Ruins no longer show gaps or a dark seam.
 - In Monagham’s dwarf factory, the gap in the right wall is closed and the floor at the doorway now lines up with the walkway outside. When you turn around after leaving, a black surface no longer blocks the view into the workshop.
-
-Requires the original Steam version of ZanZarah 1.010 (build 743506). To upgrade from 0.9.0, 0.9.1, 0.9.2 or 0.9.3, close the game, run 0.9.4 over your existing installation and select the components you want to keep. Keep `_backup_original` for rollback.
 
 ## Changes in 0.9.3
 
