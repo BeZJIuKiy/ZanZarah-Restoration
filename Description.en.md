@@ -1,4 +1,4 @@
-# ZanZarah Restoration · 0.9.5 Beta
+# ZanZarah Restoration · 0.9.6 Beta
 
 [Русский](Description.ru.md) · [Download the patch](https://github.com/BeZJIuKiy/ZanZarah-Restoration/releases/latest/download/ZanZarah-Restore-Setup.exe) · [Report a bug](https://github.com/BeZJIuKiy/ZanZarah-Restoration/issues/new/choose) · [Controller layout](#controller-layout)
 
@@ -12,7 +12,21 @@ In **ZanZarah: The Hidden Portal** on Windows, you can now look inside the taver
 
 Tested on Windows 11 with game version 1.010 ([Steam build 743506](https://store.steampowered.com/app/384570/)). You can continue from your existing saves.
 
-## What’s new in 0.9.5
+## What’s new in 0.9.6
+
+**Controller rumble in duels and exploration**
+
+- Rumble builds as you charge a spell. Separate cues tell you when to release the button and when holding it longer risks hurting your fairy. Incoming hits feel different depending on your fairy’s resistance.
+- Feel wild fairy attacks, item pickups, chests, pixie captures, whirlwind jumps and rune travel. A short pulse also tells you when you can use an item or a fairy ability nearby.
+- Select the controller icon in Settings to switch individual cues on or off, adjust overall strength or disable rumble.
+- If you miss faint cues, select the light or heavy motor threshold. Hold **A / ×** to test that motor and gradually raise the threshold until you feel it. “Default” leaves faint cues unchanged. The number in parentheses shows the test strength. Setting overall strength to 0% turns rumble off.
+- The red damage flash now covers the full screen on widescreen displays.
+
+Rumble is included in every installation. Tested on DualSense over Bluetooth with Steam Input. Motor sensitivity varies by controller.
+
+Requires the original Steam version of ZanZarah 1.010 (build 743506). To upgrade from versions 0.9.0 through 0.9.5, close the game, run 0.9.6 over your existing installation and select the components you want to keep. Keep `_backup_original` for rollback.
+
+## Changes in 0.9.5
 
 Changes to **Fast transitions between locations**
 
@@ -20,8 +34,6 @@ Changes to **Fast transitions between locations**
 - In the lava caves, turning back in the tunnel could cause Amy to fall through the floor. This has been fixed, and the camera no longer cuts through Amy at the crossing.
 - The colored lights on the lift keys are visible from a distance on the way back through the tunnel.
 - From the tavern in the elf village, you can now see the lock on Rufus’s door while the house is locked by the story.
-
-Requires the original Steam version of ZanZarah 1.010 (build 743506). To upgrade from versions 0.9.0 through 0.9.4, close the game, run 0.9.5 over your existing installation and select the components you want to keep. Keep `_backup_original` for rollback.
 
 ## Changes in 0.9.4
 
